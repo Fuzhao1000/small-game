@@ -1,0 +1,25 @@
+{
+  "pets": [
+    {
+      "id": "pet_001",
+      "name": "草履虫",
+      "hp": 50,
+      "attack": 55,
+      "defense": 30,
+      "speed": 90,
+      "skills": ["撞击", "刺丝射击"],
+      "icon": "photo/clc"
+    },
+    {
+        "id": "pet_002",
+        "name": "大肠杆菌",
+        "hp": 60,
+        "attack": 48,
+        "defense": 35,
+        "speed": 80,
+        "skills": [ "撞击", "出血" ],
+        "icon": "photo/dcgj"
+    }
+   
+  ]
+}
